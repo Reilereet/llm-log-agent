@@ -1,0 +1,9 @@
+2026-12-04 10:00:01 INFO  проход #41 начат, строк в файле: 12
+2026-12-04 10:00:02 INFO  PUT /api/v3/stocks/507 chrtId=1001 amount=10 -> 204
+2026-12-04 10:00:04 INFO  PUT /api/v3/stocks/507 chrtId=1002 amount=0 -> 204
+2026-12-04 10:00:06 WARN  PUT /api/v3/stocks/507 chrtId=1003 amount=37 -> 429 Too Many Requests, повтор через 0.5 c
+2026-12-04 10:00:07 WARN  PUT /api/v3/stocks/507 chrtId=1003 amount=37 -> 429 limited by marketplace: banned for repeated 429, пауза 20 c
+2026-12-04 10:00:27 INFO  PUT /api/v3/stocks/507 chrtId=1003 amount=37 -> 204
+2026-12-04 10:00:29 ERROR баркод 4600000000097: нет карточки в кабинете продавца, остаток не отправлен
+2026-12-04 10:00:31 INFO  PUT /api/v3/stocks/507 chrtId=1006 amount=1 -> 204
+2026-12-04 10:00:31 INFO  проход #41 завершён за 30 c: обновлено 4, не прошло 1, пропущено строк с ошибками 4
